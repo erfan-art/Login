@@ -1,0 +1,111 @@
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #e6e6e6;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+.container{
+
+    width: 350px;
+    height: 460px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 6px 10px rgba(0, 0, 0, 0.10);
+    border: none;
+    transition: .5s;
+}
+.container:hover{
+
+    transition: .5s;
+}
+
+.name , .email , .password{
+
+    display: flex;
+    flex-direction: column;
+}
+
+form{
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#title{
+
+    display: flex;
+    justify-content: center;
+}
+
+form #title{
+
+    font-size: 24px;
+}
+
+
+
+label{
+
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 12px;
+}
+input{
+
+    padding: 13px 14px;
+    border-radius: 25px;
+    border: 2px solid #dbdbdb;
+    outline: none;
+    transition: 0.25s border;
+}
+input:focus{
+
+    border-color: #000000;
+    transition: 0.25s border;
+}
+
+
+button{
+
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 22px;
+    border: 2px solid #0077ff;
+    background-color: #0077ff;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+button:hover{
+
+    border: 2px solid #005fcb;
+    background-color: #005fcb;
+    transition: 0.25s;
+    color: #ffffff;
+}
+#forgat{
+
+    display: flex;
+    justify-content: center;
+
+    font-size: 14px;
+    text-decoration: none;
+    color: #585858;
+
+    transition: .25s;
+    
+}
+#forgat:hover{
+
+    color: #000;
+    transition: .25s;
+}
